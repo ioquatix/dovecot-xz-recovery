@@ -1,0 +1,3 @@
+# user	mail_home
+user@example.com	/srv/mail/example.com/user
+other@example.org	/srv/mail/example.org/other
