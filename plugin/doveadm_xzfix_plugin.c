@@ -1,6 +1,6 @@
 /* Copyright (c) Dovecot authors (portions derived from src/doveadm/doveadm-mail-mailbox-cache.c)
    Copyright (c) 2026, Samuel Williams
-   Licensed under the GNU Lesser General Public License v2.1, see COPYING.LGPL.
+   Licensed under the GNU Lesser General Public License v2.1, see license.md.
 
    doveadm plugin providing:
 
